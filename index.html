@@ -2,1058 +2,1209 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="google-site-verification" content="6dEtaIkJpwm1sLp6CN9VNgpkugcTLIB7nE8nhp_4F8E" />
-    <title>SilverHold · Jasa Pembuatan Website Profesional</title>
-    <meta name="description" content="SilverHold - Jasa pembuatan website profesional Rp 50.000 + server bulan pertama Rp 20.000. Total awal Rp 70.000, selanjutnya Rp 20.000/bulan." />
-    <meta name="keywords" content="jasa website, pembuatan website, hosting, domain, silverhold, indonesia" />
-    <meta name="author" content="SilverHold" />
-    
-    <meta property="og:title" content="SilverHold · Jasa Pembuatan Website Profesional" />
-    <meta property="og:description" content="Jasa pembuatan website Rp 50.000 + server bulan pertama Rp 20.000. Total awal Rp 70.000, selanjutnya Rp 20.000/bulan." />
-    <meta property="og:type" content="website" />
-    
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SilverHold — Website yang bekerja untuk bisnis Anda</title>
+    <meta name="description" content="Jasa pembuatan website untuk bisnis kecil. Rp 50.000 jasa sekali + Rp 20.000/bulan server. Selesai 1–3 hari kerja." />
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230F1A14'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23C9A961' font-family='serif'>S</text></svg>" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
     <style>
-        * {
+        :root {
+            --bg:       #0F1A14;
+            --bg-alt:   #16241B;
+            --bg-soft:  #1B2B20;
+            --ink:      #F0EDE4;
+            --muted:    #8A9A8E;
+            --line:     #2A3A2E;
+            --line-soft:#1F2E24;
+            --accent:   #C9A961;
+            --accent-soft: rgba(201, 169, 97, 0.12);
+            --radius:   2px;
+            --ease:     180ms ease;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         }
-        
-        html { scroll-behavior: smooth; }
-        
+
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
         body {
-            background: linear-gradient(145deg, #0a0e1a 0%, #141c2e 50%, #1a2438 100%);
-            min-height: 100vh;
-            color: #e8ecf6;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
-            position: relative;
         }
-        
-        body::before {
-            content: '';
-            position: fixed;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background:
-                radial-gradient(ellipse at 30% 50%, rgba(192, 192, 192, 0.03) 0%, transparent 60%),
-                radial-gradient(ellipse at 70% 80%, rgba(255, 215, 0, 0.02) 0%, transparent 50%),
-                radial-gradient(ellipse at 50% 20%, rgba(59, 130, 246, 0.01) 0%, transparent 40%);
-            pointer-events: none;
-            z-index: 0;
-        }
-        
-        .portal-wrapper {
-            position: relative;
-            z-index: 1;
-            max-width: 1320px;
-            margin: 0 auto;
-            padding: 24px 20px 60px;
-        }
-        
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 16px 24px;
-            background: rgba(14, 22, 40, 0.85);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 60px;
-            margin-bottom: 24px;
-            position: sticky;
-            top: 16px;
-            z-index: 100;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-        }
-        
-        .navbar .brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-        }
-        
-        .brand-icon {
-            width: 40px;
-            height: 40px;
-            background: linear-gradient(135deg, #c0c0c0, #f5f5f5, #a8a8a8);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 20px;
-            font-weight: 900;
-            color: #0a0e1a;
-            box-shadow: 0 4px 15px rgba(192, 192, 192, 0.2);
-            flex-shrink: 0;
-            overflow: hidden;
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-        }
-        
-        .brand-icon.has-logo {
-            background-image: url('logo.jpg');
-        }
-        
-        .brand-icon.has-logo span {
-            display: none;
-        }
-        
-        .brand-text {
-            font-size: 1.3rem;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-            background: linear-gradient(to right, #f0f0f0, #d4d4d4, #b8b8b8);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-        
-        .brand-sub {
-            font-size: 0.65rem;
-            color: #8892a8;
-            letter-spacing: 2px;
-            text-transform: uppercase;
+
+        h1, h2, h3, .display {
+            font-family: 'Cormorant Garamond', Georgia, serif;
             font-weight: 500;
-        }
-        
-        .nav-links {
-            display: flex;
-            gap: 6px;
-            align-items: center;
-        }
-        
-        .nav-links a {
-            color: #8892a8;
-            text-decoration: none;
-            font-size: 0.85rem;
-            padding: 8px 16px;
-            border-radius: 40px;
-            transition: 0.2s;
-            font-weight: 500;
-        }
-        
-        .nav-links a:hover {
-            color: #f0f4fe;
-            background: rgba(255,255,255,0.05);
-        }
-        
-        .nav-cta {
-            background: linear-gradient(135deg, #fbbf24, #f59e0b) !important;
-            color: #0a0e1a !important;
-            font-weight: 700 !important;
-            padding: 8px 20px !important;
-            box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
-        }
-        
-        .nav-cta:hover {
-            background: linear-gradient(135deg, #fcd34d, #fbbf24) !important;
-            transform: translateY(-1px);
-        }
-        
-        .hero {
-            text-align: center;
-            padding: 60px 20px 40px;
-        }
-        
-        .badge-hero {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(251, 191, 36, 0.1);
-            border: 1px solid rgba(251, 191, 36, 0.25);
-            color: #fbbf24;
-            padding: 8px 20px;
-            border-radius: 60px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            margin-bottom: 24px;
-            animation: pulse-glow 2s infinite;
-        }
-        
-        @keyframes pulse-glow {
-            0%, 100% { opacity: 0.85; }
-            50% { opacity: 1; }
-        }
-        
-        .hero h1 {
-            font-size: clamp(2rem, 5vw, 3.5rem);
-            font-weight: 800;
+            letter-spacing: -0.01em;
             line-height: 1.1;
-            letter-spacing: -1px;
-            margin-bottom: 16px;
-            background: linear-gradient(135deg, #f0f0f0 0%, #c0c0c0 50%, #fbbf24 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: var(--ink);
         }
-        
-        .hero p {
-            font-size: 1.05rem;
-            color: #8892a8;
-            max-width: 620px;
-            margin: 0 auto 32px;
-            line-height: 1.6;
+
+        h1 em, h2 em, h3 em {
+            font-style: italic;
+            color: var(--accent);
+            font-weight: 400;
         }
-        
-        .hero-cta {
-            display: flex;
-            gap: 12px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin-bottom: 40px;
-        }
-        
-        .btn {
-            background: #2a3650;
-            border: none;
-            padding: 10px 24px;
-            border-radius: 60px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: 0.25s ease;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            color: #f0f4fe;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-            text-decoration: none;
-            border: 1px solid transparent;
-            font-family: inherit;
-        }
-        
-        .btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
-        }
-        
-        .btn-gold {
-            background: linear-gradient(135deg, #fbbf24, #f59e0b);
-            color: #0a0e1a;
-            box-shadow: 0 6px 16px rgba(251, 191, 36, 0.25);
-        }
-        
-        .btn-gold:hover {
-            background: linear-gradient(135deg, #fcd34d, #fbbf24);
-            color: #0a0e1a;
-        }
-        
-        .btn-outline {
-            background: transparent;
-            border: 1px solid #4a5a7a;
-            backdrop-filter: blur(4px);
-        }
-        
-        .btn-outline:hover {
-            background: rgba(74, 90, 122, 0.2);
-            border-color: #6a7a9a;
-        }
-        
-        .hero-cta .btn {
-            padding: 14px 32px;
-            font-size: 0.95rem;
-        }
-        
-        .w-full { width: 100%; }
-        
-        .stats-bar {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-            max-width: 900px;
-            margin: 0 auto 60px;
-        }
-        
-        .stat-box {
-            background: rgba(14, 22, 40, 0.7);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 24px;
-            padding: 20px 16px;
-            text-align: center;
-            transition: 0.3s;
-        }
-        
-        .stat-box:hover {
-            border-color: rgba(251, 191, 36, 0.3);
-            transform: translateY(-4px);
-        }
-        
-        .stat-box .num {
-            font-size: 2rem;
-            font-weight: 800;
-            color: #fbbf24;
-            line-height: 1;
-            margin-bottom: 6px;
-        }
-        
-        .stat-box .lbl {
-            font-size: 0.7rem;
-            color: #8892a8;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-weight: 600;
-        }
-        
-        .section { margin-bottom: 60px; }
-        
-        .section-header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-        
-        .section-header h2 {
-            font-size: clamp(1.6rem, 3vw, 2.2rem);
-            font-weight: 700;
-            color: #e8ecf6;
-            margin-bottom: 10px;
-            letter-spacing: -0.5px;
-        }
-        
-        .section-header h2 i {
-            color: #fbbf24;
-            margin-right: 10px;
-        }
-        
-        .section-header p {
-            color: #8892a8;
-            font-size: 0.95rem;
-        }
-        
-        .pricing-single {
-            max-width: 900px;
+
+        a { color: inherit; text-decoration: none; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+
+        .wrap {
+            width: 100%;
+            max-width: 1180px;
             margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 24px;
-            align-items: stretch;
+            padding: 0 32px;
         }
-        
-        .price-card {
-            background: linear-gradient(145deg, rgba(20, 30, 50, 0.95), rgba(10, 16, 30, 0.98));
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 32px;
-            padding: 44px 32px 36px;
-            text-align: center;
-            position: relative;
-            transition: 0.3s;
-            overflow: hidden;
+
+        .rule { height: 1px; background: var(--line); width: 100%; }
+
+        /* ============ HEADER ============ */
+        .site-header {
+            position: sticky;
+            top: 0;
+            background: rgba(15, 26, 20, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+            z-index: 100;
+        }
+
+        .header-inner {
             display: flex;
-            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            height: 78px;
         }
-        
-        .price-card::before {
+
+        .brand {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+        }
+
+        .brand-mark {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            line-height: 1;
+            font-weight: 500;
+            letter-spacing: 0.01em;
+        }
+
+        .brand-mark::after {
+            content: '.';
+            color: var(--accent);
+        }
+
+        .brand-tag {
+            font-size: 10px;
+            color: var(--muted);
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+        }
+
+        .nav a {
+            font-size: 13px;
+            color: var(--muted);
+            font-weight: 400;
+            letter-spacing: 0.04em;
+            transition: color var(--ease);
+            position: relative;
+        }
+
+        .nav a:not(.btn-login)::after {
             content: '';
             position: absolute;
-            top: -50%;
-            right: -30%;
-            width: 80%;
-            height: 200%;
-            background: radial-gradient(ellipse, rgba(251, 191, 36, 0.06) 0%, transparent 70%);
-            pointer-events: none;
+            left: 0;
+            bottom: -4px;
+            width: 0;
+            height: 1px;
+            background: var(--accent);
+            transition: width var(--ease);
         }
-        
-        .price-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+
+        .nav a:not(.btn-login):hover { color: var(--ink); }
+        .nav a:not(.btn-login):hover::after { width: 100%; }
+
+        .nav a.btn-login {
+            color: var(--ink);
+            padding: 9px 20px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            font-size: 12px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: background var(--ease), border-color var(--ease), color var(--ease);
         }
-        
-        .price-card.primary {
-            border-color: rgba(251, 191, 36, 0.4);
-            box-shadow: 0 0 60px rgba(251, 191, 36, 0.08);
+
+        .nav a.btn-login:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--bg);
         }
-        
-        .price-card.primary:hover {
-            border-color: rgba(251, 191, 36, 0.6);
-            box-shadow: 0 0 80px rgba(251, 191, 36, 0.15);
+
+        /* ============ HERO ============ */
+        .hero {
+            padding: 104px 0 80px;
+            position: relative;
         }
-        
-        .price-card.secondary {
-            border-color: rgba(96, 165, 250, 0.3);
-        }
-        
-        .price-card.secondary::before {
-            background: radial-gradient(ellipse, rgba(96, 165, 250, 0.06) 0%, transparent 70%);
-        }
-        
-        .price-card.secondary:hover {
-            border-color: rgba(96, 165, 250, 0.5);
-            box-shadow: 0 0 60px rgba(96, 165, 250, 0.1);
-        }
-        
-        .featured-tag {
+
+        .hero::before {
+            content: '';
             position: absolute;
-            top: 20px;
+            top: 0;
             left: 50%;
             transform: translateX(-50%);
-            background: linear-gradient(135deg, #fbbf24, #f59e0b);
-            color: #0a0e1a;
-            padding: 6px 20px;
-            border-radius: 40px;
-            font-size: 0.65rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 1.2px;
-            box-shadow: 0 4px 15px rgba(251, 191, 36, 0.4);
-            white-space: nowrap;
+            width: 1px;
+            height: 48px;
+            background: linear-gradient(to bottom, transparent, var(--line));
         }
-        
-        .price-card.secondary .featured-tag {
-            background: linear-gradient(135deg, #60a5fa, #3b82f6);
-            color: #fff;
-            box-shadow: 0 4px 15px rgba(96, 165, 250, 0.4);
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 64px;
+            align-items: end;
         }
-        
-        .price-card .plan-icon {
-            font-size: 3rem;
-            margin-bottom: 14px;
-            margin-top: 20px;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .price-card h3 {
-            font-size: 1.4rem;
-            color: #e8ecf6;
-            margin-bottom: 8px;
-            font-weight: 800;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .price-card .plan-desc {
-            color: #8892a8;
-            font-size: 0.85rem;
-            margin-bottom: 24px;
-            position: relative;
-            z-index: 1;
-            min-height: 40px;
-        }
-        
-        .price-card .price-amount {
-            font-size: 3rem;
-            font-weight: 900;
-            line-height: 1;
-            margin-bottom: 6px;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .price-card.primary .price-amount {
-            color: #fbbf24;
-            text-shadow: 0 0 40px rgba(251, 191, 36, 0.3);
-        }
-        
-        .price-card.secondary .price-amount {
-            color: #60a5fa;
-            text-shadow: 0 0 40px rgba(96, 165, 250, 0.3);
-        }
-        
-        .price-card .price-amount span {
-            font-size: 1rem;
-            color: #8892a8;
-            font-weight: 600;
-        }
-        
-        .price-card .price-period {
-            font-size: 0.7rem;
-            color: #5a6a7a;
-            margin-bottom: 28px;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            font-weight: 600;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .feature-list {
-            list-style: none;
-            text-align: left;
-            margin-bottom: 28px;
-            display: flex;
-            flex-direction: column;
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
             gap: 12px;
-            position: relative;
-            z-index: 1;
-            flex: 1;
+            font-size: 11px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 32px;
         }
-        
-        .feature-list li {
-            color: #c8d4e8;
-            font-size: 0.88rem;
+
+        .hero-eyebrow::before {
+            content: '';
+            width: 32px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 5.8vw, 5rem);
+            margin-bottom: 32px;
+            font-weight: 400;
+            letter-spacing: -0.015em;
+        }
+
+        .hero-lede {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 52ch;
+            line-height: 1.75;
+            font-weight: 300;
+        }
+
+        .hero-lede strong {
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        /* Blok harga kanan */
+        .hero-price {
+            border-left: 1px solid var(--line);
+            padding-left: 40px;
+            position: relative;
+        }
+
+        .hero-price .label {
+            font-size: 10px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+
+        .price-row {
             display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line-soft);
+            font-size: 14px;
+        }
+
+        .price-row span:first-child {
+            color: var(--muted);
+            font-weight: 300;
+            letter-spacing: 0.02em;
+        }
+
+        .price-row span:last-child {
+            font-weight: 500;
+            font-variant-numeric: tabular-nums;
+            letter-spacing: 0.02em;
+        }
+
+        .price-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 22px 0 0;
+            margin-bottom: 24px;
+            border-top: 1px solid var(--accent);
+        }
+
+        .price-total span:first-child {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: var(--accent);
+        }
+
+        .price-total span:last-child {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 40px;
+            line-height: 1;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+        }
+
+        .price-note {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.7;
+            font-weight: 300;
+            font-style: italic;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .btn {
+            display: inline-flex;
             align-items: center;
             gap: 10px;
+            padding: 14px 26px;
+            border-radius: var(--radius);
+            font-size: 12px;
+            font-weight: 500;
+            font-family: inherit;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: background var(--ease), color var(--ease), border-color var(--ease);
+            white-space: nowrap;
         }
-        
-        .feature-list li i {
-            color: #4ade80;
-            font-size: 0.85rem;
-            width: 20px;
-            height: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(74, 222, 128, 0.1);
-            border-radius: 50%;
-            flex-shrink: 0;
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg);
+            border-color: var(--accent);
         }
-        
-        .price-card .btn {
-            position: relative;
-            z-index: 1;
-            padding: 14px 28px;
-            font-size: 0.95rem;
-            font-weight: 700;
+
+        .btn-primary:hover {
+            background: #D9B972;
+            border-color: #D9B972;
         }
-        
-        .info-note {
-            max-width: 900px;
-            margin: 24px auto 0;
-            background: rgba(251, 191, 36, 0.05);
-            border: 1px solid rgba(251, 191, 36, 0.15);
-            border-radius: 20px;
-            padding: 16px 22px;
-            text-align: center;
-            color: #c8d4e8;
-            font-size: 0.85rem;
-            line-height: 1.6;
+
+        .btn-outline {
+            background: transparent;
+            color: var(--ink);
+            border-color: var(--line);
         }
-        
-        .info-note i {
-            color: #fbbf24;
-            margin-right: 6px;
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
         }
-        
-        .features-grid {
+
+        /* ============ SPEC STRIP ============ */
+        .spec-strip {
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            margin-top: 88px;
+        }
+
+        .spec-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
         }
-        
-        .feature-box {
-            background: rgba(14, 22, 40, 0.7);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            border-radius: 24px;
-            padding: 24px 20px;
-            transition: 0.3s;
+
+        .spec-item {
+            padding: 32px 28px;
+            border-right: 1px solid var(--line);
+            text-align: center;
         }
-        
-        .feature-box:hover {
-            border-color: rgba(96, 165, 250, 0.2);
-            transform: translateY(-4px);
+
+        .spec-item:first-child { padding-left: 0; }
+        .spec-item:last-child { border-right: none; padding-right: 0; }
+
+        .spec-k {
+            font-size: 10px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--muted);
+            font-weight: 500;
+            margin-bottom: 10px;
         }
-        
-        .feature-box .icon {
-            width: 48px;
-            height: 48px;
-            background: linear-gradient(135deg, rgba(96,165,250,0.15), rgba(96,165,250,0.05));
-            border-radius: 14px;
+
+        .spec-v {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 32px;
+            line-height: 1;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+        }
+
+        /* ============ SECTION ============ */
+        .section {
+            padding: 112px 0;
+        }
+
+        .section-head {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: end;
+            padding-bottom: 48px;
+            margin-bottom: 56px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section-index {
+            font-size: 11px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .section-head h2 {
+            font-size: clamp(2rem, 3.8vw, 3.2rem);
+            font-weight: 400;
+            letter-spacing: -0.015em;
+        }
+
+        .section-head p {
+            color: var(--muted);
+            font-size: 15px;
+            max-width: 42ch;
+            line-height: 1.75;
+            justify-self: end;
+            font-weight: 300;
+            font-style: italic;
+        }
+
+        /* ============ LAYANAN ============ */
+        .layanan-grid {
+            display: grid;
+            grid-template-columns: 1.7fr 1fr;
+            gap: 0;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .layanan-main {
+            padding: 56px 56px 60px;
+            border-right: 1px solid var(--line);
+            background: var(--bg-alt);
+        }
+
+        .layanan-side {
+            padding: 56px 44px 60px;
+            background: var(--bg-soft);
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 10px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            font-weight: 500;
+            padding: 6px 12px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            color: var(--muted);
+            margin-bottom: 28px;
+        }
+
+        .tag-accent {
+            color: var(--accent);
+            border-color: var(--accent);
+            background: var(--accent-soft);
+        }
+
+        .layanan-main h3 {
+            font-size: 40px;
+            margin-bottom: 16px;
+            font-weight: 400;
+            letter-spacing: -0.015em;
+        }
+
+        .layanan-main .desc {
+            color: var(--muted);
+            font-size: 15px;
+            max-width: 48ch;
+            margin-bottom: 40px;
+            line-height: 1.75;
+            font-weight: 300;
+        }
+
+        .feature-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px 32px;
+            margin-bottom: 44px;
+        }
+
+        .feature-list li {
+            font-size: 14px;
             display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.3rem;
-            color: #60a5fa;
-            margin-bottom: 14px;
-        }
-        
-        .feature-box h3 {
-            color: #e8ecf6;
-            font-size: 1rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        
-        .feature-box p {
-            color: #8892a8;
-            font-size: 0.8rem;
+            gap: 12px;
+            align-items: flex-start;
+            color: var(--ink);
             line-height: 1.6;
+            font-weight: 300;
         }
-        
-        .faq-list {
-            max-width: 800px;
-            margin: 0 auto;
+
+        .feature-list li::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+            margin-top: 8px;
+            flex-shrink: 0;
+        }
+
+        .layanan-side h3 {
+            font-size: 30px;
+            margin-bottom: 12px;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+
+        .layanan-side .desc {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 28px;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .side-price {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 48px;
+            line-height: 1;
+            font-weight: 500;
+            margin-bottom: 6px;
+            letter-spacing: -0.01em;
+        }
+
+        .side-period {
+            font-size: 11px;
+            color: var(--muted);
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            font-weight: 500;
+            margin-bottom: 28px;
+        }
+
+        .side-list {
             display: flex;
             flex-direction: column;
             gap: 12px;
+            margin-bottom: 36px;
+            padding-top: 24px;
+            border-top: 1px solid var(--line);
         }
-        
+
+        .side-list li {
+            font-size: 13px;
+            color: var(--ink);
+            display: flex;
+            gap: 10px;
+            font-weight: 300;
+            line-height: 1.5;
+        }
+
+        .side-list li::before {
+            content: '—';
+            color: var(--accent);
+            font-weight: 500;
+            flex-shrink: 0;
+        }
+
+        /* ============ PROSES ============ */
+        .proses-list {
+            border-top: 1px solid var(--line);
+        }
+
+        .proses-item {
+            display: grid;
+            grid-template-columns: 100px 1fr 2fr;
+            gap: 40px;
+            padding: 48px 0;
+            border-bottom: 1px solid var(--line);
+            align-items: baseline;
+            transition: background var(--ease);
+        }
+
+        .proses-item:hover { background: var(--bg-alt); }
+
+        .proses-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 48px;
+            line-height: 1;
+            color: var(--accent);
+            font-variant-numeric: tabular-nums;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+        }
+
+        .proses-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 30px;
+            line-height: 1.15;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+        }
+
+        .proses-desc {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.75;
+            max-width: 52ch;
+            font-weight: 300;
+        }
+
+        /* ============ FAQ ============ */
+        .faq-list {
+            border-top: 1px solid var(--line);
+        }
+
         .faq-item {
-            background: rgba(14, 22, 40, 0.7);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            border-radius: 20px;
-            overflow: hidden;
-            transition: 0.2s;
-            cursor: pointer;
+            border-bottom: 1px solid var(--line);
         }
-        
-        .faq-item:hover {
-            border-color: rgba(251, 191, 36, 0.2);
-        }
-        
+
         .faq-q {
-            padding: 18px 24px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            color: #e8ecf6;
-            font-weight: 600;
-            font-size: 0.9rem;
-            gap: 12px;
+            gap: 24px;
+            padding: 30px 0;
+            font-size: 17px;
+            font-weight: 400;
+            cursor: pointer;
+            transition: color var(--ease);
+            list-style: none;
+            font-family: 'Cormorant Garamond', serif;
+            letter-spacing: 0;
         }
-        
-        .faq-q i.chev {
-            color: #8892a8;
-            transition: transform 0.3s;
-            font-size: 0.8rem;
-        }
-        
-        .faq-item.open .faq-q i.chev {
-            transform: rotate(180deg);
-        }
-        
-        .faq-a {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s, padding 0.3s;
-            padding: 0 24px;
-            color: #8892a8;
-            font-size: 0.85rem;
-            line-height: 1.7;
-        }
-        
-        .faq-item.open .faq-a {
-            max-height: 300px;
-            padding: 0 24px 18px;
-        }
-        
-        .cta-bottom {
-            background: linear-gradient(135deg, rgba(251,191,36,0.1), rgba(251,191,36,0.02));
-            border: 1px solid rgba(251, 191, 36, 0.2);
-            border-radius: 32px;
-            padding: 48px 32px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .cta-bottom::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            right: -20%;
-            width: 60%;
-            height: 200%;
-            background: radial-gradient(ellipse, rgba(251, 191, 36, 0.08) 0%, transparent 70%);
-            pointer-events: none;
-        }
-        
-        .cta-bottom h2 {
-            font-size: clamp(1.5rem, 3vw, 2rem);
-            font-weight: 800;
-            color: #e8ecf6;
-            margin-bottom: 12px;
-            letter-spacing: -0.5px;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .cta-bottom p {
-            color: #8892a8;
-            margin-bottom: 24px;
-            font-size: 0.95rem;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .cta-bottom .btn {
-            position: relative;
-            z-index: 1;
-            padding: 14px 36px;
-            font-size: 1rem;
-        }
-        
-        .footer {
-            text-align: center;
-            padding: 40px 20px 20px;
-            margin-top: 60px;
-            border-top: 1px solid rgba(255, 255, 255, 0.05);
-        }
-        
-        .footer .brand {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            margin-bottom: 12px;
-        }
-        
-        .footer p {
-            color: #5a6a7a;
-            font-size: 0.8rem;
-            margin-bottom: 4px;
-        }
-        
-        .footer .wa-float {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: #25D366;
-            color: #0a0e1a;
-            padding: 10px 22px;
-            border-radius: 60px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.85rem;
-            margin-top: 16px;
-            transition: 0.2s;
-            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
-        }
-        
-        .footer .wa-float:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 12px 32px rgba(37, 211, 102, 0.4);
-        }
-        
-        .wa-floating {
-            position: fixed;
-            bottom: 24px;
-            right: 24px;
-            width: 60px;
-            height: 60px;
-            background: #25D366;
+
+        .faq-q::-webkit-details-marker { display: none; }
+
+        .faq-q:hover { color: var(--accent); }
+
+        .faq-icon {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--line);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #0a0e1a;
-            font-size: 1.8rem;
-            text-decoration: none;
-            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
-            transition: 0.3s;
-            z-index: 999;
-            animation: pulse-wa 2s infinite;
+            font-size: 15px;
+            color: var(--muted);
+            transition: transform var(--ease), background var(--ease), color var(--ease), border-color var(--ease);
+            font-family: 'Manrope', sans-serif;
+            font-weight: 300;
         }
-        
-        .wa-floating:hover {
-            transform: scale(1.1);
-            box-shadow: 0 12px 32px rgba(37, 211, 102, 0.6);
+
+        details[open] .faq-icon {
+            transform: rotate(45deg);
+            background: var(--accent);
+            color: var(--bg);
+            border-color: var(--accent);
         }
-        
-        @keyframes pulse-wa {
-            0%, 100% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4); }
-            50% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.7), 0 0 0 10px rgba(37, 211, 102, 0.1); }
+
+        .faq-a {
+            padding: 0 0 32px;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.8;
+            max-width: 68ch;
+            font-weight: 300;
         }
-        
-        @media (max-width: 960px) {
-            .pricing-single { grid-template-columns: 1fr; max-width: 480px; }
-            .features-grid { grid-template-columns: repeat(2, 1fr); }
-            .stats-bar { grid-template-columns: repeat(2, 1fr); }
+
+        /* ============ CTA ============ */
+        .cta-block {
+            margin: 112px 0;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 72px 56px;
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 56px;
+            align-items: center;
+            background: var(--bg-alt);
+            position: relative;
+            overflow: hidden;
         }
-        
+
+        .cta-block::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--accent), transparent);
+        }
+
+        .cta-block h2 {
+            font-size: clamp(2rem, 3.6vw, 3rem);
+            margin-bottom: 18px;
+            font-weight: 400;
+            letter-spacing: -0.015em;
+        }
+
+        .cta-block p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.75;
+            max-width: 46ch;
+            font-weight: 300;
+        }
+
+        .cta-right {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            justify-self: end;
+        }
+
+        /* ============ FOOTER ============ */
+        .site-footer {
+            border-top: 1px solid var(--line);
+            padding: 72px 0 48px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 64px;
+            margin-bottom: 56px;
+        }
+
+        .footer-brand .brand-mark {
+            font-size: 34px;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .footer-brand p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.75;
+            max-width: 34ch;
+            font-weight: 300;
+        }
+
+        .footer-col h4 {
+            font-size: 10px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .footer-col a {
+            display: block;
+            font-size: 14px;
+            color: var(--ink);
+            padding: 7px 0;
+            transition: color var(--ease);
+            font-weight: 300;
+        }
+
+        .footer-col a:hover { color: var(--accent); }
+
+        .footer-bottom {
+            border-top: 1px solid var(--line);
+            padding-top: 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 12px;
+            color: var(--muted);
+            letter-spacing: 0.04em;
+            font-weight: 300;
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 900px) {
+            .hero-grid { grid-template-columns: 1fr; gap: 56px; }
+            .hero-price { border-left: none; padding-left: 0; border-top: 1px solid var(--line); padding-top: 40px; }
+            .spec-grid { grid-template-columns: repeat(2, 1fr); }
+            .spec-item { padding: 24px 20px; }
+            .spec-item:nth-child(2) { border-right: none; }
+            .spec-item:nth-child(1), .spec-item:nth-child(2) { border-bottom: 1px solid var(--line); }
+            .section-head { grid-template-columns: 1fr; gap: 20px; }
+            .section-head p { justify-self: start; }
+            .layanan-grid { grid-template-columns: 1fr; }
+            .layanan-main { border-right: none; border-bottom: 1px solid var(--line); padding: 44px 36px 48px; }
+            .layanan-side { padding: 44px 36px 48px; }
+            .feature-list { grid-template-columns: 1fr; }
+            .proses-item { grid-template-columns: 70px 1fr; gap: 20px 32px; padding: 36px 0; }
+            .proses-desc { grid-column: 2; }
+            .cta-block { grid-template-columns: 1fr; padding: 56px 36px; gap: 32px; margin: 88px 0; }
+            .cta-right { justify-self: stretch; }
+            .cta-right .btn { width: 100%; justify-content: center; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+            .footer-brand { grid-column: 1 / -1; }
+        }
+
         @media (max-width: 600px) {
-            .portal-wrapper { padding: 14px 12px 40px; }
-            .navbar { flex-direction: column; gap: 14px; padding: 14px 18px; border-radius: 28px; }
-            .nav-links { width: 100%; justify-content: center; flex-wrap: wrap; }
-            .nav-links a { font-size: 0.8rem; padding: 6px 12px; }
-            .hero { padding: 30px 10px 20px; }
-            .hero h1 { font-size: 1.8rem; }
-            .hero p { font-size: 0.9rem; }
-            .hero-cta .btn { padding: 11px 24px; font-size: 0.85rem; }
-            .features-grid { grid-template-columns: 1fr; }
-            .stats-bar { grid-template-columns: 1fr 1fr; gap: 10px; }
-            .stat-box { padding: 14px 10px; }
-            .stat-box .num { font-size: 1.5rem; }
-            .cta-bottom { padding: 32px 20px; border-radius: 24px; }
-            .section { margin-bottom: 40px; }
-            .wa-floating { width: 52px; height: 52px; font-size: 1.5rem; bottom: 16px; right: 16px; }
-            .price-card { padding: 36px 22px 28px; border-radius: 24px; }
-            .price-card .price-amount { font-size: 2.4rem; }
-            .price-card h3 { font-size: 1.2rem; }
-            .info-note { font-size: 0.8rem; padding: 14px 18px; }
+            .wrap { padding: 0 22px; }
+            .header-inner { height: 68px; }
+            .nav { gap: 20px; }
+            .nav a:not(.btn-login) { display: none; }
+            .hero { padding: 64px 0 48px; }
+            .hero h1 { font-size: 2.4rem; }
+            .section { padding: 72px 0; }
+            .spec-item { padding: 22px 14px; }
+            .spec-v { font-size: 26px; }
+            .layanan-main, .layanan-side { padding: 36px 24px 40px; }
+            .layanan-main h3 { font-size: 32px; }
+            .side-price { font-size: 40px; }
+            .proses-num { font-size: 36px; }
+            .proses-title { font-size: 24px; }
+            .faq-q { font-size: 16px; padding: 24px 0; }
+            .cta-block { padding: 44px 26px; margin: 72px 0; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .footer-bottom { flex-direction: column; align-items: flex-start; }
         }
-        
-        @media (max-width: 380px) {
-            .nav-links a span { display: none; }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; scroll-behavior: auto !important; }
         }
     </style>
 </head>
 <body>
-<div class="portal-wrapper">
 
-    <!-- ===== NAVBAR ===== -->
-    <nav class="navbar">
-        <a href="#hero" class="brand">
-            <div class="brand-icon has-logo" id="brandIcon"><span>⚡</span></div>
-            <div>
-                <div class="brand-text" id="brandName">SilverHold</div>
-                <div class="brand-sub" id="brandTagline">Jasa Website</div>
-            </div>
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a href="#top" class="brand" aria-label="SilverHold — beranda">
+            <span class="brand-mark">SilverHold</span>
+            <span class="brand-tag">Jasa Website</span>
         </a>
-        <div class="nav-links">
-            <a href="#pricing"><i class="fas fa-tags"></i> <span>Harga</span></a>
-            <a href="#features"><i class="fas fa-star"></i> <span>Fitur</span></a>
-            <a href="#faq"><i class="fas fa-question-circle"></i> <span>FAQ</span></a>
-            <a href="#" id="navLoginBtn" class="nav-cta" target="_blank">
-                <i class="fas fa-sign-in-alt"></i> Login
-            </a>
-        </div>
-    </nav>
+        <nav class="nav" aria-label="Navigasi utama">
+            <a href="#layanan">Layanan</a>
+            <a href="#proses">Proses</a>
+            <a href="#faq">FAQ</a>
+            <a href="LOGIN_URL_DARI_CONFIG" class="btn-login" id="navLoginBtn">Login</a>
+        </nav>
+    </div>
+</header>
 
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="hero">
-        <div class="badge-hero">
-            <i class="fas fa-bolt"></i> <span id="heroBadge">Jasa Pembuatan Website Profesional</span>
+<main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+        <div class="wrap hero-grid">
+            <div>
+                <div class="hero-eyebrow">Untuk bisnis yang baru mulai</div>
+                <h1>
+                    Kehadiran digital yang <em>layak</em> untuk bisnis Anda.
+                </h1>
+                <p class="hero-lede">
+                    Kami merancang website sederhana yang bekerja: memperkenalkan bisnis Anda,
+                    membangun kepercayaan, dan memudahkan calon pelanggan menghubungi Anda —
+                    <strong>selesai dalam 1–3 hari kerja</strong>.
+                </p>
+                <div class="hero-cta">
+                    <a href="#" id="heroWaBtn" class="btn btn-primary">Mulai percakapan</a>
+                    <a href="#layanan" class="btn btn-outline">Lihat rincian</a>
+                </div>
+            </div>
+
+            <aside class="hero-price" aria-label="Rincian biaya">
+                <div class="label">Rincian investasi</div>
+                <div class="price-row">
+                    <span>Jasa pembuatan</span>
+                    <span>Rp 50.000</span>
+                </div>
+                <div class="price-row">
+                    <span>Server bulan pertama</span>
+                    <span>Rp 20.000</span>
+                </div>
+                <div class="price-total">
+                    <span>Investasi awal</span>
+                    <span>Rp 70.000</span>
+                </div>
+                <p class="price-note">
+                    Bulan-bulan berikutnya hanya Rp 20.000 untuk server.
+                    Tanpa biaya tersembunyi, tanpa kontrak tahunan.
+                </p>
+            </aside>
         </div>
-        <h1 id="heroTitle">Website Impian Anda<br>Mulai dari Rp 70.000</h1>
-        <p id="heroDesc">
-            Jasa pembuatan website profesional + server berkualitas.
-            Hanya <strong style="color:#fbbf24;">Rp 70.000</strong> di awal
-            (Rp 50.000 jasa + Rp 20.000 server bulan pertama),
-            selanjutnya cukup <strong style="color:#60a5fa;">Rp 20.000/bulan</strong>.
-        </p>
-        <div class="hero-cta">
-            <a href="#pricing" class="btn btn-gold">
-                <i class="fas fa-tags"></i> Lihat Harga
-            </a>
-            <a href="#" id="heroWaBtn" target="_blank" class="btn btn-outline">
-                <i class="fab fa-whatsapp"></i> Konsultasi Gratis
-            </a>
+
+        <div class="spec-strip">
+            <div class="wrap spec-grid">
+                <div class="spec-item">
+                    <div class="spec-k">Uptime</div>
+                    <div class="spec-v">99,9%</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-k">Pengerjaan</div>
+                    <div class="spec-v">1–3 hari</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-k">Revisi</div>
+                    <div class="spec-v">2 kali</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-k">Dukungan</div>
+                    <div class="spec-v">Setiap hari</div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- ===== STATS ===== -->
-    <div class="stats-bar" id="statsBar">
-        <div class="stat-box">
-            <div class="num" id="statUptime">99.9%</div>
-            <div class="lbl">Uptime</div>
+    <!-- ============ LAYANAN ============ -->
+    <section class="section" id="layanan">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <div class="section-index">01 — Layanan</div>
+                    <h2>Dua komponen. <em>Satu tujuan.</em></h2>
+                </div>
+                <p>
+                    Biaya sekali untuk membangun, biaya bulanan untuk menjaga.
+                    Anda dapat menghentikannya kapan saja tanpa penalti.
+                </p>
+            </div>
+
+            <div class="layanan-grid">
+                <div class="layanan-main">
+                    <span class="tag tag-accent">Sekali bayar</span>
+                    <h3>Pembuatan website</h3>
+                    <p class="desc">
+                        Website responsif hingga lima halaman, dirancang untuk
+                        memperkenalkan bisnis Anda dan menerima pesanan melalui WhatsApp.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Tampilan responsif di semua perangkat</li>
+                        <li>Hingga lima halaman</li>
+                        <li>Tombol WhatsApp terintegrasi</li>
+                        <li>Optimasi dasar mesin pencari</li>
+                        <li>Domain .vercel.app tanpa biaya</li>
+                        <li>Dua kali revisi</li>
+                    </ul>
+                    <div class="price-total" style="border-top-color: var(--line); border-bottom: none; padding-bottom: 0;">
+                        <span style="color: var(--muted); font-size: 11px;">Biaya jasa</span>
+                        <span style="font-size: 36px;">Rp 50.000</span>
+                    </div>
+                    <div style="margin-top: 36px;">
+                        <a href="#" id="orderServiceBtn" class="btn btn-primary">Pesan sekarang</a>
+                    </div>
+                </div>
+
+                <div class="layanan-side">
+                    <span class="tag">Bulanan</span>
+                    <h3>Server & perawatan</h3>
+                    <p class="desc">
+                        Hosting NVMe, cadangan mingguan, dan pemantauan uptime.
+                        Berhenti kapan saja tanpa penalti.
+                    </p>
+                    <div class="side-price">Rp 20.000</div>
+                    <div class="side-period">per bulan</div>
+                    <ul class="side-list">
+                        <li>Hosting NVMe SSD</li>
+                        <li>1 GB penyimpanan</li>
+                        <li>Cadangan mingguan</li>
+                        <li>Pemantauan 24/7</li>
+                        <li>Pembaruan & perawatan</li>
+                    </ul>
+                    <a href="#" id="orderServerBtn" class="btn btn-outline" style="width:100%; justify-content:center;">Tanya lebih lanjut</a>
+                </div>
+            </div>
         </div>
-        <div class="stat-box">
-            <div class="num" id="statSupport">24/7</div>
-            <div class="lbl">Support</div>
+    </section>
+
+    <!-- ============ PROSES ============ -->
+    <section class="section" id="proses">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <div class="section-index">02 — Proses</div>
+                    <h2>Tiga langkah. <em>Tanpa kerumitan.</em></h2>
+                </div>
+                <p>
+                    Tidak perlu mengisi formulir panjang. Cukup percakapan,
+                    lalu website Anda siap.
+                </p>
+            </div>
+
+            <div class="proses-list">
+                <div class="proses-item">
+                    <div class="proses-num">01</div>
+                    <div class="proses-title">Percakapan awal</div>
+                    <div class="proses-desc">
+                        Anda menceritakan bisnis dan tujuan website. Kami membantu
+                        menentukan halaman yang perlu ada. Tidak sampai sepuluh menit.
+                    </div>
+                </div>
+                <div class="proses-item">
+                    <div class="proses-num">02</div>
+                    <div class="proses-title">Materi & penyusunan</div>
+                    <div class="proses-desc">
+                        Kirim logo, foto produk, dan teks singkat melalui WhatsApp.
+                        Belum lengkap? Kami bantu menyusunnya bersama Anda.
+                    </div>
+                </div>
+                <div class="proses-item">
+                    <div class="proses-num">03</div>
+                    <div class="proses-title">Website mengudara</div>
+                    <div class="proses-desc">
+                        Dalam satu hingga tiga hari kerja website Anda siap.
+                        Kami bantu memasang domain dan menyambungkannya ke WhatsApp.
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="stat-box">
-            <div class="num" id="statCustomers">500+</div>
-            <div class="lbl">Pelanggan</div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <div class="section-index">03 — Pertanyaan</div>
+                    <h2>Yang sering ditanyakan.</h2>
+                </div>
+                <p>
+                    Bila belum terjawab, silakan bertanya langsung melalui WhatsApp —
+                    biasanya kami balas dalam satu jam.
+                </p>
+            </div>
+
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary class="faq-q">
+                        <span>Mengapa ada biaya server setiap bulan?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-a">
+                        Server ibarat tempat sewa. Selama website Anda ingin tetap dapat diakses,
+                        servernya harus tetap aktif. Rp 20.000 per bulan mencakup hosting,
+                        cadangan mingguan, dan pemantauan uptime.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-q">
+                        <span>Jika saya berhenti membayar, apakah website saya hilang?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-a">
+                        Website akan dinonaktifkan sementara, namun berkas dan datanya
+                        kami simpan selama 30 hari. Anda dapat mengaktifkannya kembali
+                        kapan saja dengan membayar bulan berjalan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-q">
+                        <span>Bisakah saya meminta desain mengikuti contoh tertentu?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-a">
+                        Tentu. Kirimkan tautan website yang Anda sukai, kami akan
+                        mengadaptasi struktur dan nuansanya. Selama masih dalam
+                        lingkup lima halaman, tidak ada biaya tambahan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-q">
+                        <span>Metode pembayaran apa yang tersedia?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-a">
+                        Transfer bank (BCA, Mandiri, BNI), dompet digital (DANA, OVO, GoPay),
+                        atau QRIS. Pembayaran dilakukan setelah Anda menyetujui rincian pekerjaan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-q">
+                        <span>Apakah ada jaminan bila hasilnya tidak sesuai?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-a">
+                        Ya, kami memberikan jaminan tujuh hari. Bila hasil tidak sesuai
+                        kesepakatan awal, kami perbaiki. Bila tetap tidak sesuai,
+                        biaya jasa kami kembalikan sepenuhnya.
+                    </div>
+                </details>
+            </div>
         </div>
-        <div class="stat-box">
-            <div class="num" id="statRating">5★</div>
-            <div class="lbl">Rating</div>
-        </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <div class="wrap">
+        <section class="cta-block" aria-label="Ajakan menghubungi">
+            <div>
+                <h2>Semuanya dimulai dari <em>satu percakapan</em>.</h2>
+                <p>
+                    Ceritakan bisnis Anda melalui WhatsApp. Kami bantu menentukan
+                    website seperti apa yang paling masuk akal — tanpa paksaan,
+                    tanpa biaya konsultasi.
+                </p>
+            </div>
+            <div class="cta-right">
+                <a href="#" id="ctaBottomBtn" class="btn btn-primary">Mulai percakapan</a>
+                <a href="#layanan" class="btn btn-outline">Lihat rincian</a>
+            </div>
+        </section>
     </div>
 
-    <!-- ===== PRICING ===== -->
-    <section class="section" id="pricing">
-        <div class="section-header">
-            <h2><i class="fas fa-tags"></i> Harga Transparan</h2>
-            <p>Bayar Rp 70.000 di awal (jasa + server bulan ke-1), selanjutnya Rp 20.000/bulan</p>
-        </div>
+</main>
 
-        <div class="pricing-single">
-            <!-- KARTU 1: TOTAL AWAL -->
-            <div class="price-card primary">
-                <div class="featured-tag">⭐ Paket Lengkap</div>
-                <div class="plan-icon">🚀</div>
-                <h3>Jasa + Server Bulan 1</h3>
-                <div class="plan-desc">Website profesional siap pakai + server bulan pertama</div>
-                <div class="price-amount" id="priceService">Rp 70<span>rb</span></div>
-                <div class="price-period" id="servicePeriod">sekali bayar (include server bln 1)</div>
-                <ul class="feature-list">
-                    <li><i class="fas fa-check"></i> Desain modern & responsif</li>
-                    <li><i class="fas fa-check"></i> Hingga 5 halaman</li>
-                    <li><i class="fas fa-check"></i> Domain .vercel.app</li>
-                    <li><i class="fas fa-check"></i> Optimasi SEO dasar</li>
-                    <li><i class="fas fa-check"></i> Integrasi WhatsApp</li>
-                    <li><i class="fas fa-check"></i> Revisi 2x</li>
-                    <li><i class="fas fa-check"></i> <strong style="color:#fbbf24;">GRATIS server bulan pertama</strong></li>
-                </ul>
-                <a href="#" id="orderServiceBtn" target="_blank" class="btn btn-gold w-full">
-                    <i class="fab fa-whatsapp"></i> Order Sekarang
-                </a>
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="brand-mark">SilverHold</span>
+                <p>
+                    Jasa pembuatan website untuk bisnis kecil di Indonesia.
+                    Dikerjakan dengan tangan, bukan oleh mesin.
+                </p>
             </div>
-
-            <!-- KARTU 2: BIAYA SERVER BULAN BERIKUTNYA -->
-            <div class="price-card secondary">
-                <div class="featured-tag">🔁 Per Bulan</div>
-                <div class="plan-icon">🌐</div>
-                <h3>Biaya Server</h3>
-                <div class="plan-desc">Hosting & maintenance bulan berikutnya</div>
-                <div class="price-amount" id="priceServer">Rp 20<span>rb</span></div>
-                <div class="price-period">per bulan</div>
-                <ul class="feature-list">
-                    <li><i class="fas fa-check"></i> Hosting NVMe SSD</li>
-                    <li><i class="fas fa-check"></i> 1 GB Storage</li>
-                    <li><i class="fas fa-check"></i> Keamanan Data Terjamin</li>
-                    <li><i class="fas fa-check"></i> Monitoring 24/7</li>
-                    <li><i class="fas fa-check"></i> Update & maintenance</li>
-                    <li><i class="fas fa-check"></i> Support prioritas</li>
-                </ul>
-                <a href="#" id="orderServerBtn" target="_blank" class="btn btn-outline w-full">
-                    <i class="fab fa-whatsapp"></i> Tanya Server
-                </a>
+            <div class="footer-col">
+                <h4>Navigasi</h4>
+                <a href="#layanan">Layanan</a>
+                <a href="#proses">Proses</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontak</h4>
+                <a href="#" id="footerWaBtn">WhatsApp</a>
+                <a href="LOGIN_URL_DARI_CONFIG" id="footerLoginBtn">Login pelanggan</a>
             </div>
         </div>
-
-        <div class="info-note" id="infoNote">
-            <i class="fas fa-info-circle"></i>
-            <strong>Total awal:</strong> Rp 50.000 (jasa) + Rp 20.000 (server bulan ke-1)
-            = <strong style="color:#fbbf24;">Rp 70.000</strong>.
-            Selanjutnya hanya <strong style="color:#60a5fa;">Rp 20.000/bulan</strong> untuk biaya server.
+        <div class="footer-bottom">
+            <span>© <span id="year">2026</span> SilverHold. Dibuat di Indonesia.</span>
+            <span>Harga sudah termasuk pajak.</span>
         </div>
-    </section>
+    </div>
+</footer>
 
-    <!-- ===== FITUR ===== -->
-    <section class="section" id="features">
-        <div class="section-header">
-            <h2><i class="fas fa-star"></i> Kenapa SilverHold?</h2>
-            <p>Fitur unggulan yang kami tawarkan</p>
-        </div>
-
-        <div class="features-grid">
-            <div class="feature-box">
-                <div class="icon"><i class="fas fa-bolt"></i></div>
-                <h3>Super Cepat</h3>
-                <p>Server NVMe SSD dengan kecepatan akses tinggi dan latency rendah.</p>
-            </div>
-            <div class="feature-box">
-                <div class="icon"><i class="fas fa-lock"></i></div>
-                <h3>Keamanan Data</h3>
-                <p>Data Anda terjamin aman dengan enkripsi dan proteksi berlapis.</p>
-            </div>
-            <div class="feature-box">
-                <div class="icon"><i class="fas fa-headset"></i></div>
-                <h3>Support 24/7</h3>
-                <p>Tim support profesional siap membantu kapan pun dibutuhkan.</p>
-            </div>
-            <div class="feature-box">
-                <div class="icon"><i class="fas fa-chart-line"></i></div>
-                <h3>Monitoring Real-time</h3>
-                <p>Pantau uptime, performa, dan masa aktif website Anda real-time.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== FAQ ===== -->
-    <section class="section" id="faq">
-        <div class="section-header">
-            <h2><i class="fas fa-question-circle"></i> Pertanyaan Umum</h2>
-            <p>Jawaban untuk pertanyaan yang sering ditanyakan</p>
-        </div>
-
-        <div class="faq-list">
-            <div class="faq-item" onclick="toggleFaq(this)">
-                <div class="faq-q">
-                    Bagaimana cara order?
-                    <i class="fas fa-chevron-down chev"></i>
-                </div>
-                <div class="faq-a">
-                    Klik tombol "Order Sekarang" atau "Konsultasi Gratis", lalu chat via WhatsApp.
-                    Tim kami akan membantu prosesnya dari konsultasi sampai website Anda online.
-                </div>
-            </div>
-            <div class="faq-item" onclick="toggleFaq(this)">
-                <div class="faq-q">
-                    Kenapa ada biaya server per bulan?
-                    <i class="fas fa-chevron-down chev"></i>
-                </div>
-                <div class="faq-a">
-                    Biaya Rp 20.000/bulan digunakan untuk maintenance hosting, keamanan data,
-                    monitoring, dan update berkala. Pembayaran pertama Rp 70.000 sudah termasuk
-                    biaya jasa Rp 50.000 + server bulan pertama Rp 20.000.
-                </div>
-            </div>
-            <div class="faq-item" onclick="toggleFaq(this)">
-                <div class="faq-q">
-                    Apakah ada garansi uang kembali?
-                    <i class="fas fa-chevron-down chev"></i>
-                </div>
-                <div class="faq-a">
-                    Ya, kami memberikan garansi 7 hari uang kembali untuk jasa pembuatan jika Anda
-                    tidak puas dengan hasilnya. Tanpa pertanyaan, tanpa ribet.
-                </div>
-            </div>
-            <div class="faq-item" onclick="toggleFaq(this)">
-                <div class="faq-q">
-                    Berapa lama proses pembuatan?
-                    <i class="fas fa-chevron-down chev"></i>
-                </div>
-                <div class="faq-a">
-                    Rata-rata 1-3 hari kerja tergantung kompleksitas website. Untuk website simple,
-                    bisa selesai dalam 1 hari.
-                </div>
-            </div>
-            <div class="faq-item" onclick="toggleFaq(this)">
-                <div class="faq-q">
-                    Metode pembayaran apa saja?
-                    <i class="fas fa-chevron-down chev"></i>
-                </div>
-                <div class="faq-a">
-                    Kami menerima transfer bank (BCA, Mandiri, BNI), e-wallet (DANA, OVO, GoPay),
-                    dan QRIS untuk kemudahan Anda.
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== CTA BOTTOM ===== -->
-    <section class="cta-bottom">
-        <h2>Siap Punya Website Sendiri?</h2>
-        <p id="ctaBottomDesc">Hanya Rp 70.000 di awal (Rp 50.000 jasa + Rp 20.000 server bulan pertama), selanjutnya Rp 20.000/bulan</p>
-        <a href="#" id="ctaBottomBtn" target="_blank" class="btn btn-gold">
-            <i class="fab fa-whatsapp"></i> Order Sekarang
-        </a>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
-    <footer class="footer">
-        <div class="brand">
-            <div class="brand-icon has-logo" id="footerBrandIcon"><span>⚡</span></div>
-            <div>
-                <div class="brand-text" id="footerBrandName">SilverHold</div>
-                <div class="brand-sub" id="footerBrandTagline">Jasa Website</div>
-            </div>
-        </div>
-        <p>© <span id="year">2026</span> <span id="footerBrandName2">SilverHold</span>. All rights reserved.</p>
-        <p>Made with ❤️ in Indonesia</p>
-        <a href="#" id="footerWaBtn" target="_blank" class="wa-float">
-            <i class="fab fa-whatsapp"></i> Chat dengan Kami
-        </a>
-    </footer>
-
-</div>
-
-<!-- ===== FLOATING WA ===== -->
-<a href="#" id="floatingWaBtn" target="_blank" class="wa-floating" title="Chat via WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-</a>
-
+<script src="config.js"></script>
 <script>
-    function toggleFaq(el) {
-        el.classList.toggle('open');
+(function () {
+    'use strict';
+
+    const cfg = window.SILVERHOLD_CONFIG || {
+        branding: { name: 'SilverHold', tagline: 'Jasa Website' },
+        contact:  { whatsapp: '6281234567890' },
+        links:    { login: 'login.php' },
+        pricing:  { jasaPrice: 50000, serverPrice: 20000 }
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const waLink = (msg) => {
+        const base = 'https://wa.me/' + cfg.contact.whatsapp;
+        return msg ? base + '?text=' + encodeURIComponent(msg) : base;
+    };
+
+    document.title = cfg.branding.name + ' — Website yang bekerja untuk bisnis Anda';
+    const year = $('year');
+    if (year) year.textContent = new Date().getFullYear();
+
+    const loginUrl = (cfg.links && cfg.links.login) || 'login.php';
+    ['navLoginBtn', 'footerLoginBtn'].forEach((id) => {
+        const el = $(id);
+        if (el) el.href = loginUrl;
+    });
+
+    const waDefault = 'Halo ' + cfg.branding.name + ', saya ingin bertanya mengenai pembuatan website.';
+    ['heroWaBtn', 'ctaBottomBtn', 'footerWaBtn'].forEach((id) => {
+        const el = $(id);
+        if (el) el.href = waLink(waDefault);
+    });
+
+    const jasa  = cfg.pricing.jasaPrice;
+    const srv   = cfg.pricing.serverPrice;
+    const total = jasa + srv;
+
+    const orderServiceBtn = $('orderServiceBtn');
+    if (orderServiceBtn) {
+        orderServiceBtn.href = waLink(
+            'Halo ' + cfg.branding.name + ', saya ingin memesan paket website (Rp ' +
+            total.toLocaleString('id-ID') + ': jasa + server bulan pertama).'
+        );
     }
 
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-            const target = document.querySelector(targetId);
+    const orderServerBtn = $('orderServerBtn');
+    if (orderServerBtn) {
+        orderServerBtn.href = waLink(
+            'Halo ' + cfg.branding.name + ', saya ingin bertanya mengenai biaya server Rp ' +
+            srv.toLocaleString('id-ID') + ' per bulan.'
+        );
+    }
+
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach((item) => {
+        item.addEventListener('toggle', () => {
+            if (item.open) {
+                faqItems.forEach((other) => {
+                    if (other !== item) other.open = false;
+                });
+            }
+        });
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', (e) => {
+            const id = anchor.getAttribute('href');
+            if (id === '#' || id.length < 2) return;
+            const target = document.querySelector(id);
             if (target) {
                 e.preventDefault();
                 target.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1061,173 +1212,12 @@
         });
     });
 
-    const navbar = document.querySelector('.navbar');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 20) {
-            navbar.style.boxShadow = '0 15px 40px rgba(0,0,0,0.5)';
-        } else {
-            navbar.style.boxShadow = '0 10px 30px rgba(0,0,0,0.3)';
-        }
-    });
-
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
-            }
-        });
-    }, observerOptions);
-
-    document.querySelectorAll('.price-card, .feature-box, .stat-box, .faq-item').forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(20px)';
-        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-        observer.observe(el);
-    });
-</script>
-
-<!-- ===== CONFIG LOADER ===== -->
-<script src="config.js"></script>
-<script>
-(function() {
-    if (!window.SILVERHOLD_CONFIG) {
-        console.warn('⚠️ config.js tidak ditemukan! Menggunakan default.');
-        return;
-    }
-    
-    const cfg = window.SILVERHOLD_CONFIG;
-    const $ = id => document.getElementById(id);
-    const setText = (id, t) => { const el = $(id); if (el) el.textContent = t; };
-    const setHref = (id, h) => { const el = $(id); if (el) el.href = h; };
-    const setHtml = (id, h) => { const el = $(id); if (el) el.innerHTML = h; };
-    
-    const waLink = (msg = '') => {
-        const base = `https://wa.me/${cfg.contact.whatsapp}`;
-        return msg ? `${base}?text=${encodeURIComponent(msg)}` : base;
-    };
-    
-    const formatRp = n => 'Rp ' + n.toLocaleString('id-ID');
-    
-    // ===== HITUNG HARGA =====
-    const jasaPrice   = cfg.pricing.jasaPrice;    // 50.000
-    const serverPrice = cfg.pricing.serverPrice;  // 20.000
-    const totalAwal   = jasaPrice + serverPrice;  // 70.000
-    
-    // ===== MAINTENANCE MODE =====
-    if (cfg.maintenance.enabled) {
-        document.body.innerHTML = `
-            <div style="position:fixed;inset:0;background:linear-gradient(145deg,#0a0e1a 0%,#141c2e 50%,#1a2438 100%);display:flex;justify-content:center;align-items:center;padding:20px;z-index:99999;font-family:Inter,sans-serif;">
-                <div style="max-width:480px;background:rgba(14,22,40,0.85);backdrop-filter:blur(20px);border:1px solid rgba(251,191,36,0.2);border-radius:40px;padding:48px 36px;text-align:center;color:#e8ecf6;box-shadow:0 30px 80px rgba(0,0,0,0.6);">
-                    <div style="font-size:5rem;margin-bottom:20px;">🔧</div>
-                    <h1 style="font-size:1.6rem;font-weight:800;margin-bottom:12px;background:linear-gradient(135deg,#f0f0f0,#fbbf24);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Sedang Maintenance</h1>
-                    <p style="color:#8892a8;font-size:0.95rem;line-height:1.7;margin-bottom:24px;">${cfg.maintenance.message}</p>
-                    <div style="background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.2);border-radius:20px;padding:16px 20px;margin-bottom:24px;text-align:left;">
-                        <div style="display:flex;align-items:center;gap:10px;color:#c8d4e8;font-size:0.85rem;padding:6px 0;">
-                            <span>⏱️</span>
-                            <span>Estimasi selesai: <strong style="color:#fbbf24;">${cfg.maintenance.estimatedTime}</strong></span>
-                        </div>
-                    </div>
-                    <a href="${waLink('Halo, saya ingin bertanya tentang maintenance website.')}" target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#0a0e1a;padding:14px 32px;border-radius:60px;font-weight:700;text-decoration:none;font-size:0.95rem;box-shadow:0 6px 20px rgba(37,211,102,0.3);">
-                        💬 Hubungi via WhatsApp
-                    </a>
-                    <p style="color:#5a6a7a;font-size:0.75rem;margin-top:24px;">© ${new Date().getFullYear()} ${cfg.branding.name}</p>
-                </div>
-            </div>
-        `;
-        return;
-    }
-    
-    // ===== BRANDING =====
-    document.title = `${cfg.branding.name} · Jasa Pembuatan Website Profesional`;
-    setText('brandName', cfg.branding.name);
-    setText('brandTagline', cfg.branding.tagline);
-    setText('footerBrandName', cfg.branding.name);
-    setText('footerBrandTagline', cfg.branding.tagline);
-    setText('footerBrandName2', cfg.branding.name);
-    setText('year', new Date().getFullYear());
-    
-    // ===== HERO =====
-    setHtml('heroTitle', `Website Impian Anda<br>Mulai dari ${formatRp(totalAwal)}`);
-    if ($('heroDesc')) {
-        $('heroDesc').innerHTML = `
-            Jasa pembuatan website profesional + server berkualitas.
-            Hanya <strong style="color:#fbbf24;">${formatRp(totalAwal)}</strong> di awal
-            (${formatRp(jasaPrice)} jasa + ${formatRp(serverPrice)} server bulan pertama),
-            selanjutnya cukup <strong style="color:#60a5fa;">${formatRp(serverPrice)}/bulan</strong>.`;
-    }
-    
-    // ===== STATS =====
-    setText('statUptime', cfg.stats.uptime);
-    setText('statSupport', cfg.stats.support);
-    setText('statCustomers', cfg.stats.customers);
-    setText('statRating', cfg.stats.rating);
-    
-    // ===== LINKS (LOGIN ke Cloudflare Tunnel dari config) =====
-    setHref('navLoginBtn', cfg.links.login);
-    setHref('heroWaBtn', waLink(`Halo ${cfg.branding.name}, saya mau pesan jasa pembuatan website`));
-    setHref('orderServiceBtn', waLink(`Halo ${cfg.branding.name}, saya mau pesan paket Website ${formatRp(totalAwal)} (${formatRp(jasaPrice)} jasa + ${formatRp(serverPrice)} server bulan pertama)`));
-    setHref('orderServerBtn', waLink(`Halo ${cfg.branding.name}, saya mau tanya soal Biaya Server ${formatRp(serverPrice)}/bulan`));
-    setHref('ctaBottomBtn', waLink(`Halo ${cfg.branding.name}, saya mau pesan jasa pembuatan website ${formatRp(totalAwal)}`));
-    setHref('footerWaBtn', waLink(`Halo ${cfg.branding.name}, saya tertarik dengan jasa pembuatan website`));
-    setHref('floatingWaBtn', waLink(`Halo ${cfg.branding.name}, saya tertarik dengan jasa pembuatan website`));
-    
-    // ===== PRICING CARDS =====
-    setHtml('priceService', `Rp ${(totalAwal/1000)}<span>rb</span>`);
-    const servicePeriod = $('servicePeriod');
-    if (servicePeriod) servicePeriod.textContent = 'sekali bayar (include server bln 1)';
-    
-    setHtml('priceServer', `Rp ${(serverPrice/1000)}<span>rb</span>`);
-    
-    // ===== CTA BOTTOM =====
-    setText('ctaBottomDesc', 
-        `Hanya ${formatRp(totalAwal)} di awal (${formatRp(jasaPrice)} jasa + ${formatRp(serverPrice)} server bulan pertama), selanjutnya ${formatRp(serverPrice)}/bulan`);
-    
-    // ===== INFO NOTE =====
-    const infoNote = $('infoNote');
-    if (infoNote) {
-        infoNote.innerHTML = `
-            <i class="fas fa-info-circle"></i>
-            <strong>Total awal:</strong> ${formatRp(jasaPrice)} (jasa) + ${formatRp(serverPrice)} (server bulan ke-1)
-            = <strong style="color:#fbbf24;">${formatRp(totalAwal)}</strong>.
-            Selanjutnya hanya <strong style="color:#60a5fa;">${formatRp(serverPrice)}/bulan</strong> untuk biaya server.`;
-    }
-    
-    // ===== SECTION MAINTENANCE =====
-    if (cfg.sectionMaintenance.disableLogin) {
-        const btn = $('navLoginBtn');
-        if (btn) {
-            btn.style.opacity = '0.5';
-            btn.style.pointerEvents = 'none';
-            btn.title = cfg.messages.loginDisabled;
-        }
-    }
-    
-    // ===== PROMO BANNER =====
-    if (cfg.features.showPromoBanner && cfg.features.promoBannerText) {
-        const banner = document.createElement('div');
-        banner.style.cssText = `position:fixed;top:0;left:0;right:0;background:linear-gradient(135deg,#fbbf24,#f59e0b);color:#0a0e1a;text-align:center;padding:10px 20px;font-size:0.85rem;font-weight:700;z-index:9999;box-shadow:0 4px 20px rgba(251,191,36,0.3);`;
-        banner.innerHTML = `<a href="${cfg.features.promoBannerLink}" style="color:#0a0e1a;text-decoration:none;">${cfg.features.promoBannerText}</a>`;
-        document.body.prepend(banner);
-        document.body.style.paddingTop = '40px';
-    }
-    
-    // ===== HIDE SECTIONS =====
-    if (!cfg.features.showStats)      { const el = $('statsBar'); if (el) el.style.display = 'none'; }
-    if (!cfg.features.showPricing)    { const el = $('pricing');  if (el) el.style.display = 'none'; }
-    if (!cfg.features.showFeatures)   { const el = $('features'); if (el) el.style.display = 'none'; }
-    if (!cfg.features.showFAQ)        { const el = $('faq');      if (el) el.style.display = 'none'; }
-    if (!cfg.features.showCTA)        { const el = document.querySelector('.cta-bottom'); if (el) el.style.display = 'none'; }
-    if (!cfg.features.showFloatingWA) { const el = $('floatingWaBtn'); if (el) el.style.display = 'none'; }
-    
-    console.log(`%c⚙️ Config loaded: ${cfg.branding.name} v${cfg.version}`, 'color:#fbbf24;font-weight:bold;');
-    console.log(`%cMaintenance: ${cfg.maintenance.enabled ? '🔴 ON' : '🟢 OFF'}`, cfg.maintenance.enabled ? 'color:#f87171;' : 'color:#4ade80;');
+    console.log(
+        '%c' + cfg.branding.name + ' — forest editorial loaded',
+        'color:#C9A961;font-weight:bold;'
+    );
 })();
 </script>
+
 </body>
 </html>
